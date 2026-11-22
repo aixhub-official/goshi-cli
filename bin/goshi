@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+# ========================================================
+# GOSHI CLI - Next-Gen AIX Builder Engine
+# Linux, macOS & Termux Launcher
+# AIX Hub Store 2027 • https://aixhub.store
+# Developer: Abid Ali Bhatti (AIX Hub)
+# ========================================================
+
+BASE_DIR="$(cd "$(dirname "$0")" && pwd)"
+exec node "$BASE_DIR/goshi.js" "$@"

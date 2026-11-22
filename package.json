@@ -1,0 +1,31 @@
+{
+  "name": "goshi-cli",
+  "version": "1.0.0",
+  "description": "Next-Gen Autonomous AIX Builder Engine & Bytecode Armor for MIT App Inventor 2 & Kodular",
+  "main": "bin/goshi.js",
+  "bin": {
+    "goshi": "./bin/goshi.js"
+  },
+  "scripts": {
+    "doctor": "node bin/goshi.js doctor",
+    "create": "node bin/goshi.js create",
+    "build": "node bin/goshi.js build"
+  },
+  "keywords": [
+    "aix",
+    "app-inventor",
+    "kodular",
+    "niotron",
+    "android-extension",
+    "extension-builder",
+    "goshi",
+    "goshi-cli",
+    "aix-hub"
+  ],
+  "author": "Abid Ali Bhatti (AIX Hub)",
+  "homepage": "https://aixhub.store",
+  "license": "MIT",
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  }
+}

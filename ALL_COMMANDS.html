@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOSHI CLI & AIX Studio 2027 - Complete Commands Guide</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --card: #0f1422;
+      --card-border: rgba(0, 242, 254, 0.2);
+      --accent: #00f2fe;
+      --accent-green: #38ef7d;
+      --accent-purple: #c084fc;
+      --text: #f1f5f9;
+      --text-dim: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 30px 16px; line-height: 1.6; }
+    .container { max-width: 900px; margin: 0 auto; }
+    .header { text-align: center; margin-bottom: 30px; padding: 24px; border-radius: 14px; background: linear-gradient(135deg, rgba(0,242,254,0.1), rgba(56,239,125,0.06)); border: 1px solid var(--card-border); }
+    h1 { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 6px; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 15px; margin-bottom: 10px; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 16px; background: rgba(0,242,254,0.15); color: var(--accent); font-size: 12px; font-weight: 700; }
+    .section-title { font-size: 19px; font-weight: 700; color: #fff; margin: 28px 0 14px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; }
+    .cmd-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 10px; padding: 14px 18px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: transform 0.15s, border-color 0.15s; }
+    .cmd-card:hover { transform: translateX(3px); border-color: rgba(0,242,254,0.45); }
+    .cmd-left { flex: 1; }
+    .cmd-code { font-family: Consolas, monospace; font-size: 14px; color: var(--accent-green); background: #04060c; padding: 6px 12px; border-radius: 6px; display: inline-block; margin-bottom: 6px; border: 1px solid rgba(255,255,255,0.08); }
+    .cmd-desc { font-size: 13px; color: var(--text-dim); }
+    .btn-copy { background: rgba(0,242,254,0.12); color: var(--accent); border: 1px solid rgba(0,242,254,0.3); padding: 7px 14px; border-radius: 6px; font-weight: 700; font-size: 12px; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+    .btn-copy:hover { background: var(--accent); color: #040814; }
+    .badge-shield { background: rgba(255,170,0,0.15); color: #ffaa00; border: 1px solid rgba(255,170,0,0.3); }
+    .footer { text-align: center; margin-top: 40px; color: var(--text-dim); font-size: 13px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.08); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="badge">AIX Hub Store 2027</span>
+      <h1>GOSHI CLI & AIX Studio 2027</h1>
+      <div class="subtitle">Complete Commands Cheat Sheet & Quick Reference</div>
+      <p style="font-size: 13px; color: var(--text-dim);">Developer: Abid Ali Bhatti (AIX Hub) &bull; Official Store: https://aixhub.store</p>
+    </div>
+
+    <!-- 1. Create -->
+    <div class="section-title">✨ 1. Project Creation Commands (نیا پروجیکٹ بنانا)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi create MyExtension</div>
+        <div class="cmd-desc">انٹرایکٹو پروجیکٹ میکر (پیکیج، ڈویلپر نام اور لینگویج سیٹ کرتا ہے)</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi create MyExtension', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi create MyExtension -y</div>
+        <div class="cmd-desc">فاسٹ موڈ: ڈیفالٹ سیٹنگز کے ساتھ فوراً پروجیکٹ بناتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi create MyExtension -y', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi create MyExt --package com.abid.myext --author "Abid Ali Bhatti"</div>
+        <div class="cmd-desc">براہ راست کسٹم پیکیج اور مصنف نام کے ساتھ پروجیکٹ تخلیق کرنا</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi create MyExt --package com.abid.myext --author &quot;Abid Ali Bhatti&quot;', this)">Copy</button>
+    </div>
+
+    <!-- 2. Build -->
+    <div class="section-title">⚡ 2. Compilation & Build Commands (ایکسٹینشن بلڈ کرنا)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi build</div>
+        <div class="cmd-desc">موجودہ فولڈر کو پروڈکشن .aix پیکیج میں کمپائل کرتا ہے (Saved in out/)</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi build', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi build --shield</div>
+        <div class="cmd-desc"><strong>2027 بائٹ کوڈ آرمر:</strong> تمام URLs، خفیہ کیز انکرپٹ ہوں گی اور اینٹی JADX ٹریپس لگیں گے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi build --shield', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi build --clean</div>
+        <div class="cmd-desc">بلڈ سے پہلے پرانی کیشے ڈیلیٹ کر کے بالکل فریش بلڈ بناتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi build --clean', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi build --release</div>
+        <div class="cmd-desc">انتہائی سلم اور آپٹمائزڈ پروڈکشن بلڈ بناتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi build --release', this)">Copy</button>
+    </div>
+
+    <!-- 3. Verify -->
+    <div class="section-title">🔍 3. License Audit & Verification (لائسنس اور تصدیق)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi verify out/MyExtension.aix</div>
+        <div class="cmd-desc">چیک کرتا ہے کہ ایکسٹینشن Goshi CLI اور AIX Hub کے آفیشل لائسنس سے بنی ہے یا نہیں</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi verify out/MyExtension.aix', this)">Copy</button>
+    </div>
+
+    <!-- 4. Maven Sentinel & Auto-Upgrader -->
+    <div class="section-title">🛡️ 4. Maven Sentinel & 1-Click Auto-Upgrader (عالمی لائبریری اپڈیٹ اور خودکار اپ گریڈر)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi check-libs</div>
+        <div class="cmd-desc"><strong>عالمی اپڈیٹ چیک:</strong> منسلک لائبریریز کو Maven Central اور Google Maven کے ساتھ چیک کر کے نئے ورژنز بتاتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi check-libs', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi update-libs</div>
+        <div class="cmd-desc"><strong>1-کلک خودکار اپ گریڈر:</strong> نئے ورژنز ڈاؤن لوڈ کر کے پرانی فائلوں سے بدلتا ہے اور اصل فائلوں کو libs/.backup/ میں محفوظ رکھتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi update-libs', this)">Copy</button>
+    </div>
+
+    <!-- 5. System -->
+    <div class="section-title">🩺 5. Diagnostics & Utilities (سسٹم چیک اور ٹولز)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi doctor</div>
+        <div class="cmd-desc">سسٹم ہیلتھ چیک: Node.js، Java JDK، Google D8 اور اینڈرائیڈ SDK کی تصدیق</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi doctor', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi info</div>
+        <div class="cmd-desc">پروجیکٹ کے کمپوننٹس، میتھڈز، ایونٹس اور پیکیج کے اعداد و شمار دکھاتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi info', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi guide</div>
+        <div class="cmd-desc">بصری اور تفصیلی انٹرایکٹو یوزر گائیڈ کو براؤزر میں کھولتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi guide', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">goshi clean</div>
+        <div class="cmd-desc">عارضی کیشے اور بلڈ فائلز کو صاف کرتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('goshi clean', this)">Copy</button>
+    </div>
+
+    <!-- 6. Studio & Desktop -->
+    <div class="section-title">🖥️ 6. Desktop Software & Studio (اسٹوڈیو اور ڈیسک ٹاپ سافٹ ویئر)</div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">AIX-Studio-2027.exe</div>
+        <div class="cmd-desc">سنگل کلک ڈیسک ٹاپ سافٹ ویئر لانچر (بیک گراؤنڈ سرور خودکار آن کرتا ہے)</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('AIX-Studio-2027.exe', this)">Copy</button>
+    </div>
+    <div class="cmd-card">
+      <div class="cmd-left">
+        <div class="cmd-code">npm start</div>
+        <div class="cmd-desc">لوکل ویب اسٹوڈیو کو http://localhost:3000 پر اسٹارٹ کرتا ہے</div>
+      </div>
+      <button class="btn-copy" onclick="copyText('npm start', this)">Copy</button>
+    </div>
+
+    <div class="footer">
+      AIX Hub Store 2027 &bull; Developer: <strong>Abid Ali Bhatti (AIX Hub)</strong> &bull; Portal: <a href="https://aixhub.store" target="_blank" style="color: var(--accent);">https://aixhub.store</a> &bull; WhatsApp: +923449490070
+    </div>
+  </div>
+
+  <script>
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.innerText;
+        btn.innerText = 'Copied! ✅';
+        btn.style.background = '#38ef7d';
+        btn.style.color = '#040814';
+        setTimeout(() => {
+          btn.innerText = orig;
+          btn.style.background = '';
+          btn.style.color = '';
+        }, 1500);
+      });
+    }
+  </script>
+</body>
+</html>

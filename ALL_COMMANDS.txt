@@ -1,0 +1,136 @@
+================================================================================
+          AIX HUB STUDIO 2027 & GOSHI CLI - ALL COMMANDS CHEAT SHEET
+          Platform: https://aixhub.store | Developer: Abid Ali Bhatti (AIX Hub)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. PROJECT CREATION COMMANDS (نیا پروجیکٹ بنانا)
+--------------------------------------------------------------------------------
+goshi create MyExtension
+  -> Interactive Project Creator: asks Package Name, Author, Language.
+
+goshi create
+  -> Prompts for Extension Name first, then Package, Author, Language.
+
+goshi create MyExtension -y
+  -> Fast mode: creates project instantly with smart defaults.
+
+goshi create MyExtension --package com.abid.myext --author "Abid Ali Bhatti"
+  -> Creates project with custom package and author directly from CLI flags.
+
+
+--------------------------------------------------------------------------------
+2. COMPILATION & BUILD COMMANDS (ایکسٹینشن بلڈ کرنا)
+--------------------------------------------------------------------------------
+cd MyExtension
+goshi build
+  -> Compiles project into production-ready .aix in out/ folder.
+
+goshi build "D:\path\to\MyExtension"
+  -> Compiles any project from outside its directory.
+
+goshi build --clean
+  -> Cleans build cache before compiling fresh .aix.
+
+goshi build --release
+  -> High-performance optimized release build.
+
+goshi build --out "D:\MyExtensions"
+  -> Saves output .aix to custom folder.
+
+goshi build --min-sdk 14
+  -> Overrides minimum Android API level (Default: 14).
+
+
+--------------------------------------------------------------------------------
+3. 2027 CODE SHIELD & ANTI-DECOMPILE (اینٹی ہیکنگ اور شیلڈ پروٹیکشن)
+--------------------------------------------------------------------------------
+goshi build --shield
+  -> 2027 Advanced Bytecode Armor: Encrypts all URLs, API keys & tokens
+     using dynamic byte-arrays, and injects anti-JADX / anti-CFR traps.
+
+goshi build -s
+  -> Shortcut for --shield.
+
+goshi build --armor
+  -> Alternate flag for 2027 Bytecode Armor.
+
+
+--------------------------------------------------------------------------------
+4. LICENSE AUDIT & VERIFICATION (لائسنس اور تصدیق)
+--------------------------------------------------------------------------------
+goshi verify out/MyExtension.aix
+  -> Audits any .aix file and confirms if it was built with Goshi CLI
+     under the official AIX Hub Store license.
+
+goshi inspect out/MyExtension.aix
+  -> Alternate command for extension verification.
+
+
+--------------------------------------------------------------------------------
+5. MAVEN SENTINEL & AUTO-UPGRADER (عالمی لائبریری اپڈیٹ چیکر اور اپ گریڈر)
+--------------------------------------------------------------------------------
+goshi check-libs
+  -> Scans attached libraries in libs/ & deps/ and checks Maven Central &
+     Google Maven worldwide for newer stable releases.
+
+goshi check-libs [folder]
+  -> Audits library versions for a specific project folder.
+
+goshi update-libs
+  -> 1-Click Multi-Maven Auto-Upgrader: Downloads latest releases from Maven
+     Central, replaces old libraries, and 100% preserves original files
+     safely in libs/.backup/.
+
+
+--------------------------------------------------------------------------------
+6. SYSTEM DIAGNOSTIC & UTILITIES (سسٹم چیک اور ٹولز)
+--------------------------------------------------------------------------------
+goshi doctor
+  -> Checks Node.js, Java JDK (javac), Google D8, and Android SDK readiness.
+
+goshi info
+  -> Displays component stats: Methods, Events, Properties, and Package.
+
+goshi clean
+  -> Deletes temp build folders and cached artifacts.
+
+goshi guide
+  -> Opens interactive visual documentation in default web browser.
+
+goshi setup
+  -> Opens Windows & Termux zero-state setup kit in browser.
+
+goshi version
+  -> Prints current Goshi CLI version (v1.0.0).
+
+goshi help
+  -> Displays quick CLI help menu.
+
+
+--------------------------------------------------------------------------------
+7. WEB STUDIO & DESKTOP SOFTWARE (ڈیسک ٹاپ سافٹ ویئر)
+--------------------------------------------------------------------------------
+AIX-Studio-2027.exe
+  -> Launches native Windows Desktop software with silent background engine.
+
+npm start
+  -> Starts local Web Studio IDE at http://localhost:3000.
+
+START_ONLINE_STUDIO.bat
+  -> Starts Web Studio and creates secure live Cloudflare tunnel URL.
+
+
+--------------------------------------------------------------------------------
+8. ANDROID TERMUX COMMANDS (موبائل ٹرمکس)
+--------------------------------------------------------------------------------
+pkg update && pkg upgrade -y
+pkg install nodejs-lts openjdk-17 git -y
+goshi create MobileExt
+cd MobileExt
+goshi build --shield
+
+
+================================================================================
+Official Portal: https://aixhub.store | WhatsApp: +923449490070
+================================================================================

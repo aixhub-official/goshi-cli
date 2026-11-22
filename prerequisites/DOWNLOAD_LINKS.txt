@@ -1,0 +1,40 @@
+========================================================================
+   GOSHI CLI v1.0.0 - SYSTEM PREREQUISITES & OFFICIAL DOWNLOAD LINKS
+   Platform: AIX Hub Store 2027 • https://aixhub.store
+   Developer: Abid Ali Bhatti (AIX Hub) • WhatsApp: +923449490070
+========================================================================
+
+To create and build App Inventor / Kodular extensions with Goshi CLI, 
+your computer needs only TWO free software installed:
+
+------------------------------------------------------------------------
+1. Node.js (v18, v20, or v22 LTS Recommended)
+------------------------------------------------------------------------
+- Purpose: Executes the Goshi CLI engine.
+- Official Portal: https://nodejs.org/en/download
+- Direct Windows 64-bit Installer (.msi):
+  https://nodejs.org/dist/v22.11.0/node-v22.11.0-x64.msi
+* Note: During installation, leave default settings with "Add to PATH" checked.
+
+------------------------------------------------------------------------
+2. Java Development Kit 17 (OpenJDK 17 LTS - Recommended)
+------------------------------------------------------------------------
+- Purpose: Compiles extension Java classes via `javac`.
+- Official Portal: https://adoptium.net/temurin/releases/?version=17
+- Direct Windows 64-bit Installer (.msi):
+  https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_x64_windows_hotspot_17.0.13_11.msi
+* Alternative (Oracle JDK 17):
+  https://www.oracle.com/java/technologies/downloads/#java17
+* Note: In installer, make sure to enable "Set JAVA_HOME variable" and "Add to PATH".
+
+------------------------------------------------------------------------
+3. Android Termux Mobile Setup (If using Phone):
+------------------------------------------------------------------------
+- Install Termux from F-Droid: https://f-droid.org/repo/com.termux_1020.apk
+- Run in Termux:
+  pkg update && pkg install nodejs-lts openjdk-17 -y
+
+========================================================================
+Everything else (Android SDK API 36, Google D8 Engine, AndroidRuntime.jar,
+androidx, and json.jar) is ALREADY BUNDLED inside GOSHI CLI!
+========================================================================
