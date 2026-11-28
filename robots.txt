@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aixhub-official.github.io/goshi-cli/sitemap.xml

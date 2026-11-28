@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOSHI CLI — Autonomous AIX Extension Builder Engine | MIT App Inventor, Kodular, Niotron</title>
+  <meta name="description" content="GOSHI CLI is a fast, offline-capable AIX Extension Builder Engine and Bytecode Armor for MIT App Inventor 2, Kodular, Niotron, and AndroidBuilder by Abid Ali Bhatti (AIX Hub)." />
+  <meta name="keywords" content="goshi-cli, goshi cli, aix extension builder, mit app inventor extension, kodular extension builder, niotron extension builder, androidbuilder, aixhub, bytecode armor, d8 dex" />
+  <meta name="author" content="Abid Ali Bhatti (AIX Hub)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aixhub-official.github.io/goshi-cli/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GOSHI CLI — Autonomous AIX Extension Builder Engine" />
+  <meta property="og:description" content="Build, optimize, protect, and compile .aix extensions for MIT App Inventor 2, Kodular, Niotron, and AndroidBuilder on Windows, Linux, macOS, and Android Termux." />
+  <meta property="og:url" content="https://aixhub-official.github.io/goshi-cli/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GOSHI CLI",
+    "alternateName": "goshi-cli",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, Linux, macOS, Android (Termux)",
+    "description": "Autonomous AIX Extension Builder Engine & Bytecode Armor for MIT App Inventor 2, Kodular, Niotron, and AndroidBuilder.",
+    "url": "https://aixhub-official.github.io/goshi-cli/",
+    "downloadUrl": "https://github.com/aixhub-official/goshi-cli/releases",
+    "codeRepository": "https://github.com/aixhub-official/goshi-cli",
+    "sameAs": [
+      "https://github.com/aixhub-official/goshi-cli",
+      "https://aixhub.store"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Abid Ali Bhatti"
+    }
+  }
+  </script>
+  <style>
+    :root { --bg: #0b1120; --card: #111827; --border: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #10b981; --accent2: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 32px 16px; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .hero { background: linear-gradient(135deg, #0f172a, #1e293b); border: 1px solid var(--border); border-radius: 16px; padding: 36px 28px; margin-bottom: 24px; }
+    .badge { display: inline-block; background: rgba(16,185,129,0.14); color: var(--accent); border: 1px solid rgba(16,185,129,0.35); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+    h1 { font-size: clamp(26px, 4vw, 38px); margin-bottom: 12px; }
+    p.lead { color: var(--muted); font-size: 17px; margin-bottom: 22px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 15px; }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-secondary { background: #1e293b; color: var(--text); border: 1px solid #334155; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .card h2 { font-size: 18px; margin-bottom: 8px; color: var(--accent2); }
+    .card p { color: var(--muted); font-size: 14px; }
+    pre { background: #020617; border: 1px solid var(--border); border-radius: 10px; padding: 16px; overflow-x: auto; font-size: 13px; color: #e2e8f0; margin-top: 10px; }
+    footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 28px; }
+    a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">AIX Extension Builder Engine • v1.0.0</span>
+      <h1>GOSHI CLI</h1>
+      <p class="lead">
+        Autonomous, offline-capable command-line compiler &amp; Bytecode Armor for building high-performance
+        Android extensions (<code>.aix</code>) for <strong>MIT App Inventor 2</strong>, <strong>Kodular</strong>,
+        <strong>Niotron</strong>, and <strong>AndroidBuilder</strong>.
+      </p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/aixhub-official/goshi-cli" rel="noopener">View on GitHub</a>
+        <a class="btn btn-secondary" href="https://github.com/aixhub-official/goshi-cli/releases" rel="noopener">Download Releases</a>
+        <a class="btn btn-secondary" href="ALL_COMMANDS.html">Command Reference</a>
+        <a class="btn btn-secondary" href="https://aixhub.store" rel="noopener">AIX Hub Store</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Google D8 Turbo Pipeline</h2>
+        <p>Compiles Java extensions with standard <code>javac</code> and Google D8 dexing targeting Android SDK API 36 (Android 7 to 17+).</p>
+      </article>
+      <article class="card">
+        <h2>2027 Bytecode Armor</h2>
+        <p>Optional <code>--shield</code> protection with polymorphic string encryption and anti-decompiler control-flow traps.</p>
+      </article>
+      <article class="card">
+        <h2>JAR &amp; AAR Multi-Lib Resolver</h2>
+        <p>Drop <code>.jar</code> or <code>.aar</code> files into <code>libs/</code> with automatic class resolution and Maven dependency checks.</p>
+      </article>
+      <article class="card">
+        <h2>Cross-Platform + Termux</h2>
+        <p>Works on Windows, Linux, macOS, and directly on Android smartphones via Termux.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Quick Install &amp; Build</h2>
+      <pre>git clone https://github.com/aixhub-official/goshi-cli.git
+cd goshi-cli
+goshi doctor
+goshi build MyExtension</pre>
+    </section>
+
+    <footer>
+      Created by <strong>Abid Ali Bhatti (AIX Hub)</strong> •
+      <a href="https://github.com/aixhub-official/goshi-cli">github.com/aixhub-official/goshi-cli</a> •
+      <a href="https://aixhub.store">aixhub.store</a>
+    </footer>
+  </main>
+</body>
+</html>
